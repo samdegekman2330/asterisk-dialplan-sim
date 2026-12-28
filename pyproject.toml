@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asterisk-dialplan-sim"
+version = "0.1.0"
+description = "Simulate dialling a number through an Asterisk extensions.conf dialplan"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["asterisk", "dialplan", "extensions.conf", "simulator", "voip"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Communications :: Telephony",
+]
+
+[project.scripts]
+dialplan-sim = "dialplan_sim.cli:main"
+
+[tool.setuptools]
+packages = ["dialplan_sim"]
